@@ -1,0 +1,573 @@
+{
+ "license": "CC BY-NC 4.0 (derived from KITScenes, https://kitscenes.com)",
+ "files": [
+  {
+   "file": "media/gallery/scene01_c34c778f_f000_049_front_gt_vs_render.gif",
+   "scene_id": "c34c778f-ad8c-0aa9-7e1a-c86a73f887c7_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene01_c34c778f_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene01_c34c778f_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "c34c778f-ad8c-0aa9-7e1a-c86a73f887c7_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene01_c34c778f_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene01_c34c778f_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "c34c778f-ad8c-0aa9-7e1a-c86a73f887c7_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene02_142f1419_f000_049_front_gt_vs_render.gif",
+   "scene_id": "142f1419-b6f2-4215-4055-6eb161f63043_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene02_142f1419_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene02_142f1419_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "142f1419-b6f2-4215-4055-6eb161f63043_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene02_142f1419_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene02_142f1419_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "142f1419-b6f2-4215-4055-6eb161f63043_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene03_97dabcaa_f000_049_front_gt_vs_render.gif",
+   "scene_id": "97dabcaa-1326-de39-cd3b-a06f172cc391_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene03_97dabcaa_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene03_97dabcaa_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "97dabcaa-1326-de39-cd3b-a06f172cc391_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene03_97dabcaa_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene03_97dabcaa_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "97dabcaa-1326-de39-cd3b-a06f172cc391_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene04_88eb87cc_f000_049_front_gt_vs_render.gif",
+   "scene_id": "88eb87cc-d708-3ddd-22e3-8d625a7bba1c_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene04_88eb87cc_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene04_88eb87cc_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "88eb87cc-d708-3ddd-22e3-8d625a7bba1c_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene04_88eb87cc_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene04_88eb87cc_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "88eb87cc-d708-3ddd-22e3-8d625a7bba1c_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene05_dfd0a29e_f000_049_front_gt_vs_render.gif",
+   "scene_id": "dfd0a29e-2652-6a96-a795-4646fd537bc8_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene05_dfd0a29e_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene05_dfd0a29e_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "dfd0a29e-2652-6a96-a795-4646fd537bc8_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene05_dfd0a29e_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene05_dfd0a29e_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "dfd0a29e-2652-6a96-a795-4646fd537bc8_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene06_cae6cee2_f000_049_front_gt_vs_render.gif",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene06_cae6cee2_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene06_cae6cee2_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene07_ed483615_f000_049_front_gt_vs_render.gif",
+   "scene_id": "ed483615-48ce-22f2-c4d6-4c99785a652a_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene07_ed483615_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene07_ed483615_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "ed483615-48ce-22f2-c4d6-4c99785a652a_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene07_ed483615_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene07_ed483615_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "ed483615-48ce-22f2-c4d6-4c99785a652a_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene08_2fdbc831_f000_049_front_gt_vs_render.gif",
+   "scene_id": "2fdbc831-6b26-a99e-5d30-da446ff9083c_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene08_2fdbc831_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene08_2fdbc831_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "2fdbc831-6b26-a99e-5d30-da446ff9083c_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene08_2fdbc831_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene08_2fdbc831_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "2fdbc831-6b26-a99e-5d30-da446ff9083c_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene09_43051003_f000_049_front_gt_vs_render.gif",
+   "scene_id": "43051003-0718-fd6a-f114-5bd3d0ae2ea4_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene09_43051003_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene09_43051003_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "43051003-0718-fd6a-f114-5bd3d0ae2ea4_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene09_43051003_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene09_43051003_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "43051003-0718-fd6a-f114-5bd3d0ae2ea4_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene10_88fa0276_f000_049_front_gt_vs_render.gif",
+   "scene_id": "88fa0276-50e9-23b0-faac-ef2ff0dde4a2_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene10_88fa0276_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene10_88fa0276_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "88fa0276-50e9-23b0-faac-ef2ff0dde4a2_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene10_88fa0276_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene10_88fa0276_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "88fa0276-50e9-23b0-faac-ef2ff0dde4a2_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene11_a79920fb_f000_049_front_gt_vs_render.gif",
+   "scene_id": "a79920fb-65b4-6669-d23a-b97f8e678d3c_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene11_a79920fb_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene11_a79920fb_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "a79920fb-65b4-6669-d23a-b97f8e678d3c_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene11_a79920fb_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene11_a79920fb_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "a79920fb-65b4-6669-d23a-b97f8e678d3c_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene12_9b25d1ae_f050_099_front_gt_vs_render.gif",
+   "scene_id": "9b25d1ae-ea9b-f0c8-5263-bd2eecd04f82_f050_099",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene12_9b25d1ae_f050_099_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene12_9b25d1ae_f050_099_lateral_front_0-3m.jpg",
+   "scene_id": "9b25d1ae-ea9b-f0c8-5263-bd2eecd04f82_f050_099",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene12_9b25d1ae_f050_099_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene12_9b25d1ae_f050_099_lateral_2m_6cam.jpg",
+   "scene_id": "9b25d1ae-ea9b-f0c8-5263-bd2eecd04f82_f050_099",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene13_129e38d8_f140_189_front_gt_vs_render.gif",
+   "scene_id": "129e38d8-a45c-1cff-ac4a-966e9bb34ae7_f140_189",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene13_129e38d8_f140_189_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene13_129e38d8_f140_189_lateral_front_0-3m.jpg",
+   "scene_id": "129e38d8-a45c-1cff-ac4a-966e9bb34ae7_f140_189",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene13_129e38d8_f140_189_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene13_129e38d8_f140_189_lateral_2m_6cam.jpg",
+   "scene_id": "129e38d8-a45c-1cff-ac4a-966e9bb34ae7_f140_189",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene14_8c73bd14_f080_129_front_gt_vs_render.gif",
+   "scene_id": "8c73bd14-c47c-b27e-764a-90d8cd802255_f080_129",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene14_8c73bd14_f080_129_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene14_8c73bd14_f080_129_lateral_front_0-3m.jpg",
+   "scene_id": "8c73bd14-c47c-b27e-764a-90d8cd802255_f080_129",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene14_8c73bd14_f080_129_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene14_8c73bd14_f080_129_lateral_2m_6cam.jpg",
+   "scene_id": "8c73bd14-c47c-b27e-764a-90d8cd802255_f080_129",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene15_714e42ee_f350_399_front_gt_vs_render.gif",
+   "scene_id": "714e42ee-4393-c376-987b-4b9d5d1e713d_f350_399",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene15_714e42ee_f350_399_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene15_714e42ee_f350_399_lateral_front_0-3m.jpg",
+   "scene_id": "714e42ee-4393-c376-987b-4b9d5d1e713d_f350_399",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene15_714e42ee_f350_399_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene15_714e42ee_f350_399_lateral_2m_6cam.jpg",
+   "scene_id": "714e42ee-4393-c376-987b-4b9d5d1e713d_f350_399",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene16_7c9c73da_f130_179_front_gt_vs_render.gif",
+   "scene_id": "7c9c73da-3d1b-c220-62a0-43053caab6bb_f130_179",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene16_7c9c73da_f130_179_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene16_7c9c73da_f130_179_lateral_front_0-3m.jpg",
+   "scene_id": "7c9c73da-3d1b-c220-62a0-43053caab6bb_f130_179",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene16_7c9c73da_f130_179_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene16_7c9c73da_f130_179_lateral_2m_6cam.jpg",
+   "scene_id": "7c9c73da-3d1b-c220-62a0-43053caab6bb_f130_179",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene17_0a91c894_f500_549_front_gt_vs_render.gif",
+   "scene_id": "0a91c894-723b-6703-6946-326e1078fe20_f500_549",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene17_0a91c894_f500_549_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene17_0a91c894_f500_549_lateral_front_0-3m.jpg",
+   "scene_id": "0a91c894-723b-6703-6946-326e1078fe20_f500_549",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene17_0a91c894_f500_549_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene17_0a91c894_f500_549_lateral_2m_6cam.jpg",
+   "scene_id": "0a91c894-723b-6703-6946-326e1078fe20_f500_549",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene18_efbc5ca2_f140_189_front_gt_vs_render.gif",
+   "scene_id": "efbc5ca2-b6f7-96fc-3b53-1ce2bbd7416e_f140_189",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene18_efbc5ca2_f140_189_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene18_efbc5ca2_f140_189_lateral_front_0-3m.jpg",
+   "scene_id": "efbc5ca2-b6f7-96fc-3b53-1ce2bbd7416e_f140_189",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene18_efbc5ca2_f140_189_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene18_efbc5ca2_f140_189_lateral_2m_6cam.jpg",
+   "scene_id": "efbc5ca2-b6f7-96fc-3b53-1ce2bbd7416e_f140_189",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene19_fe9a7691_f000_049_front_gt_vs_render.gif",
+   "scene_id": "fe9a7691-ee33-aa70-27e6-1326d4637a43_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene19_fe9a7691_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene19_fe9a7691_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "fe9a7691-ee33-aa70-27e6-1326d4637a43_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene19_fe9a7691_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene19_fe9a7691_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "fe9a7691-ee33-aa70-27e6-1326d4637a43_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene20_dcb9022b_f000_049_front_gt_vs_render.gif",
+   "scene_id": "dcb9022b-1d5e-5122-3d63-7105446a9a28_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene20_dcb9022b_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene20_dcb9022b_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "dcb9022b-1d5e-5122-3d63-7105446a9a28_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene20_dcb9022b_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene20_dcb9022b_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "dcb9022b-1d5e-5122-3d63-7105446a9a28_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene21_6cca7ef2_f000_049_front_gt_vs_render.gif",
+   "scene_id": "6cca7ef2-652f-216b-0371-ab50e64b48d8_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene21_6cca7ef2_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene21_6cca7ef2_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "6cca7ef2-652f-216b-0371-ab50e64b48d8_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene21_6cca7ef2_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene21_6cca7ef2_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "6cca7ef2-652f-216b-0371-ab50e64b48d8_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene22_ae7727db_f000_049_front_gt_vs_render.gif",
+   "scene_id": "ae7727db-85fc-f469-f8ae-fecdcc0ec0bc_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene22_ae7727db_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene22_ae7727db_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "ae7727db-85fc-f469-f8ae-fecdcc0ec0bc_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene22_ae7727db_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene22_ae7727db_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "ae7727db-85fc-f469-f8ae-fecdcc0ec0bc_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene23_bd362c34_f190_239_front_gt_vs_render.gif",
+   "scene_id": "bd362c34-6788-b8ea-d2dd-d778b9a9696f_f190_239",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene23_bd362c34_f190_239_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene23_bd362c34_f190_239_lateral_front_0-3m.jpg",
+   "scene_id": "bd362c34-6788-b8ea-d2dd-d778b9a9696f_f190_239",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene23_bd362c34_f190_239_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene23_bd362c34_f190_239_lateral_2m_6cam.jpg",
+   "scene_id": "bd362c34-6788-b8ea-d2dd-d778b9a9696f_f190_239",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene24_5aaa3555_f080_129_front_gt_vs_render.gif",
+   "scene_id": "5aaa3555-2bdc-bbd6-b240-35a1bccbe73e_f080_129",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene24_5aaa3555_f080_129_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene24_5aaa3555_f080_129_lateral_front_0-3m.jpg",
+   "scene_id": "5aaa3555-2bdc-bbd6-b240-35a1bccbe73e_f080_129",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene24_5aaa3555_f080_129_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene24_5aaa3555_f080_129_lateral_2m_6cam.jpg",
+   "scene_id": "5aaa3555-2bdc-bbd6-b240-35a1bccbe73e_f080_129",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene25_d0270ccd_f000_049_front_gt_vs_render.gif",
+   "scene_id": "d0270ccd-9a63-34a5-48dc-e5c7bb547014_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene25_d0270ccd_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene25_d0270ccd_f000_049_lateral_front_0-3m.jpg",
+   "scene_id": "d0270ccd-9a63-34a5-48dc-e5c7bb547014_f000_049",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene25_d0270ccd_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene25_d0270ccd_f000_049_lateral_2m_6cam.jpg",
+   "scene_id": "d0270ccd-9a63-34a5-48dc-e5c7bb547014_f000_049",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/gallery/scene26_13bc569c_f050_099_front_gt_vs_render.gif",
+   "scene_id": "13bc569c-4cca-4431-6731-9684b3b8bffc_f050_099",
+   "kind": "reconstruction preview",
+   "content": "front camera, ground truth (top) over SplatPilot render (bottom), recorded trajectory, seconds 1-4 of the clip, 6 fps",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene26_13bc569c_f050_099_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/lateral/scene26_13bc569c_f050_099_lateral_front_0-3m.jpg",
+   "scene_id": "13bc569c-4cca-4431-6731-9684b3b8bffc_f050_099",
+   "kind": "lateral-shift strip",
+   "content": "front camera at the middle evaluation timestamp, ego shifted 0/1/2/3 m right (top) and left (bottom); labels = evaluation verdict",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene26_13bc569c_f050_099_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral/scene26_13bc569c_f050_099_lateral_2m_6cam.jpg",
+   "scene_id": "13bc569c-4cca-4431-6731-9684b3b8bffc_f050_099",
+   "kind": "lateral-shift, six cameras",
+   "content": "all six cameras with the ego shifted 2 m right at the middle evaluation timestamp; labels = evaluation verdict"
+  },
+  {
+   "file": "media/hero/scene06_cae6cee2_gt_vs_render_3cam.gif",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "reconstruction preview",
+   "content": "front-left / front / front-right, ground truth over render",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_gt_vs_render_6cam.mp4"
+  },
+  {
+   "file": "media/hero/scene06_cae6cee2_gt_vs_render_6cam.jpg",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "reconstruction still",
+   "content": "six cameras, ground truth over render, t=2.5 s"
+  },
+  {
+   "file": "media/actor_control/scene01_c34c778f_actor2_counterfactual_2m.gif",
+   "scene_id": "c34c778f-ad8c-0aa9-7e1a-c86a73f887c7_f000_049",
+   "kind": "actor control",
+   "content": "actor 2 recorded vs shifted 2 m (actor-local lateral, smoothstep ramp), front camera",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene01_c34c778f_f000_049_actor2_counterfactual_2m_front.mp4"
+  },
+  {
+   "file": "media/demos/interactive_driving_scene06_front.gif",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "interactive driving",
+   "content": "frames streamed by `splatpilot web` while driving with W/A/D/S over its WebSocket API, real-time rate",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_web_drive_front.mp4"
+  },
+  {
+   "file": "media/demos/interactive_driving_scene06_cockpit_view.jpg",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "interactive driving",
+   "content": "one frame of the 'Front + strip' view streamed by `splatpilot web`",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_web_drive_cockpit.mp4"
+  },
+  {
+   "file": "media/lateral_sweeps/scene04_88eb87cc_f000_049_lateral_sweep_front.gif",
+   "scene_id": "88eb87cc-d708-3ddd-22e3-8d625a7bba1c_f000_049",
+   "kind": "lateral sweep",
+   "content": "front camera, scene time fixed, ego slid 0 -> +6 -> 0 -> -6 -> 0 m in 0.5 m steps; overlay shows the evaluated usable range",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene04_88eb87cc_f000_049_lateral_sweep_front.mp4"
+  },
+  {
+   "file": "media/lateral_sweeps/scene06_cae6cee2_f000_049_lateral_sweep_front.gif",
+   "scene_id": "cae6cee2-0157-5e0f-13da-85022c734acf_f000_049",
+   "kind": "lateral sweep",
+   "content": "front camera, scene time fixed, ego slid 0 -> +6 -> 0 -> -6 -> 0 m in 0.5 m steps; overlay shows the evaluated usable range",
+   "full_video": "https://github.com/CodeName-Detective/SplatPilot/releases/download/v0.1.0/splatpilot_scene06_cae6cee2_f000_049_lateral_sweep_front.mp4"
+  }
+ ]
+}

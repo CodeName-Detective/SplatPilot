@@ -1,0 +1,30 @@
+# Validated per-scene HUGSIM+EMD overrides (no-ego corrected ground, 30K), machine paths removed.
+semantic: true
+affine: true
+unicycle: false
+uc_reg: false
+uc_fit_iter: 100
+ignore_dynamic: false
+data_type: kitscenes
+uc_opt_pos: false
+emd:
+  enabled: true
+  gaussian_embedding_dim: 4
+  temporal_embedding_dim: 32
+  min_embeddings: 30
+  max_embeddings: 150
+  c2f_temporal_iter: 20000
+  embedding_lr: 0.0025
+  motion_lr_init: 0.00016
+  motion_lr_final: 1.6e-06
+  embedding_reg_weight: 1.0
+ego_training_mask:
+  enabled: true
+  rescale_loss: true
+train:
+  iterations: 30000
+  checkpoint_iterations:
+  - 15000
+  - 30000
+opt:
+  position_lr_max_steps: 30000

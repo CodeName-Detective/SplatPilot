@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "splatpilot"
+version = "0.1.0"
+description = "Interactive autonomous driving simulation and dynamic scene reconstruction using 3D Gaussian Splatting, powered by HUGSIM + EMD"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.12"
+keywords = ["gaussian-splatting", "3dgs", "autonomous-driving", "simulation", "neural-rendering", "hugsim", "dynamic-scenes"]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "Operating System :: POSIX :: Linux",
+  "Environment :: GPU :: NVIDIA CUDA :: 12",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "imageio>=2.34",
+  "jaxtyping>=0.2",
+  "matplotlib>=3.8",
+  "numpy>=1.26,<2",
+  "omegaconf>=2.3",
+  "opencv-python>=4.10",
+  "open3d>=0.18",
+  "plyfile>=1.0",
+  "roma>=1.5",
+  "scipy>=1.14",
+  "torchmetrics>=1.7",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "httpx>=0.27"]   # httpx: Starlette TestClient for the web server tests
+# Raw KITScenes preparation: SegFormer Cityscapes semantics (weights are
+# fetched into the standard Hugging Face cache on first use) and LiDAR parquet
+# reading.  PyTorch/torchvision CUDA builds remain environment-managed.
+kitscenes = [
+  "transformers>=4.46,<5",
+  "huggingface-hub>=0.36,<1",
+  "safetensors>=0.4",
+  "pillow>=10",
+  "pyarrow>=15,<26",   # pyarrow 26 requires NumPy 2; SplatPilot pins NumPy < 2
+]
+# Optional SeamSeg instance generation for clips without dataset-supplied
+# processed/seamseg_instances: a pure-PyTorch port of the upstream inference
+# path (weights are user-supplied, CC BY-NC-SA 4.0, never bundled).  PyTorch
+# CUDA builds remain environment-managed.
+seamseg = [
+  "pillow>=10",
+]
+# Browser driving client (`splatpilot web`): FastAPI/uvicorn server with a
+# WebSocket frame stream; the renderer itself needs the CUDA runtime above.
+web = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "websockets>=12",
+]
+
+[project.scripts]
+splatpilot = "splatpilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["splatpilot*"]
+
+[tool.setuptools.package-data]
+"splatpilot.web" = ["static/*"]
+"splatpilot.configs" = ["*.yaml", "actor_extraction/*.json"]
+"splatpilot.datasets.kitscenes" = ["assets/ego_masks/*.png", "assets/ego_train_masks/*.png"]
+"splatpilot.backends.hugsim.native" = ["assets/vehicle_template/*.ply", "utils/LICENSE.md"]
+
+[project.urls]
+Homepage = "https://github.com/CodeName-Detective/SplatPilot"
+Issues = "https://github.com/CodeName-Detective/SplatPilot/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

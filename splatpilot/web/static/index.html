@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SplatPilot Interactive Driving Simulator</title>
+  <link rel="stylesheet" href="/static/style.css?v=6">
+</head>
+<body>
+  <header>
+    <div class="brand">SplatPilot <span>Interactive Driving Simulator</span></div>
+    <div class="scene-bar">
+      <label for="scene-select">Scene</label>
+      <select id="scene-select"></select>
+      <select id="end-policy" title="What happens when the recorded time span ends">
+        <option value="loop" selected>loop time</option>
+        <option value="clamp">clamp time</option>
+        <option value="stop">stop time</option>
+      </select>
+      <button id="load-button" class="primary">Load</button>
+      <button id="unload-button">Unload</button>
+      <button id="refresh-button" title="Rescan asset roots">Rescan</button>
+    </div>
+    <div id="status-pill" class="pill idle">no scene</div>
+  </header>
+
+  <main>
+    <section class="viewport" id="viewport" tabindex="0">
+      <img id="view" alt="rendered view" draggable="false">
+      <div id="overlay" class="overlay">
+        <div class="overlay-box">
+          <h2>Select a scene and press Load</h2>
+          <p>Click the view (or anywhere on the page) and drive with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>.
+             The scene stays still at its start until the first key, so pick the camera view first.
+             <kbd>Space</kbd> pauses, <kbd>R</kbd> / <b>Reset to start</b> returns to the start of the scene and waits again,
+             <kbd>1</kbd>–<kbd>6</kbd> pick a camera, <kbd>9</kbd> front + strip, <kbd>0</kbd> all six.
+             <b>Reset all</b> unloads the scene and returns here.</p>
+        </div>
+      </div>
+      <div class="hud" id="hud">
+        <div><span class="k">render</span><span id="hud-render-fps">–</span><span class="u">fps</span></div>
+        <div><span class="k">stream</span><span id="hud-stream-fps">–</span><span class="u">fps</span></div>
+        <div><span class="k">speed</span><span id="hud-speed">–</span><span class="u">km/h</span></div>
+        <div><span class="k">time</span><span id="hud-time">–</span><span class="u">s</span></div>
+        <div><span class="k">state</span><span id="hud-state">–</span></div>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <h3>Camera</h3>
+      <div class="camera-grid" id="camera-buttons"></div>
+
+      <h3>Simulation</h3>
+      <div class="row">
+        <button id="pause-button">Pause</button>
+        <button id="reset-button" title="Back to the start of the scene; waits for a key">Reset to start</button>
+        <button id="reset-all-button" class="warn" title="Unload the scene and return to the scene selection">Reset all</button>
+      </div>
+      <label class="slider">
+        <span>Top speed <b id="speed-scale-label">54 km/h</b></span>
+        <input type="range" id="speed-scale" min="0.25" max="3" step="0.25" value="1">
+      </label>
+      <label class="slider">
+        <span>JPEG quality <b id="quality-label">85</b></span>
+        <input type="range" id="quality" min="30" max="100" step="5" value="85">
+      </label>
+
+      <h3>Telemetry</h3>
+      <table class="telemetry">
+        <tr><td>Scene</td><td id="t-scene">–</td></tr>
+        <tr><td>Actors</td><td id="t-actors">–</td></tr>
+        <tr><td>Position</td><td id="t-position">–</td></tr>
+        <tr><td>Yaw</td><td id="t-yaw">–</td></tr>
+        <tr><td>Throttle / steer</td><td id="t-input">–</td></tr>
+        <tr><td>Render / encode</td><td id="t-latency">–</td></tr>
+        <tr><td>Scene time</td><td id="t-range">–</td></tr>
+        <tr><td>GPU memory</td><td id="t-gpu">–</td></tr>
+        <tr><td>Frame</td><td id="t-frame">–</td></tr>
+        <tr><td>Load time</td><td id="t-load">–</td></tr>
+      </table>
+
+      <h3>Keys</h3>
+      <div class="keys" id="keys">
+        <span data-key="w">W</span><span data-key="a">A</span><span data-key="s">S</span><span data-key="d">D</span>
+      </div>
+      <p class="hint">W/S accelerate / brake &amp; reverse, A/D steer. Dynamic actors replay their recorded trajectories on the scene clock.</p>
+      <p class="hint" id="problems"></p>
+    </aside>
+  </main>
+
+  <script src="/static/app.js?v=6"></script>
+</body>
+</html>

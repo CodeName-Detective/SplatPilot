@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+/build/
+dist/
+.venv/
+venv/
+
+# Locally built CUDA dependency sources (scripts/install_cuda_dependencies.sh)
+.deps/
+
+# Scene builds, assets, checkpoints and datasets never belong in the repository
+RENDERER_BUILDS/
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.npy
+*.ply
+!splatpilot/backends/hugsim/native/assets/vehicle_template/*.ply
+data/
+datasets_raw/
+
+# Generated outputs
+eval/
+outputs/
+*.mp4
+*.log
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

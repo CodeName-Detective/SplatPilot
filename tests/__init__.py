@@ -1,0 +1,1 @@
+"""World renderer tests."""

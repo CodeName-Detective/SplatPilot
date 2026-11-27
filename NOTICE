@@ -1,0 +1,158 @@
+SplatPilot
+Copyright (c) 2026 SplatPilot contributors
+
+SplatPilot combines original code with code derived from several open-source
+projects, and its demonstration media are derived from the KITScenes dataset.
+Not everything in this repository is under the same license. In short:
+
+  * SplatPilot's own code and the HUGSIM-derived code: MIT (see LICENSE).
+  * Files carrying the Inria header: Gaussian-Splatting License,
+    NON-COMMERCIAL research and evaluation use only.
+  * EMD-derived code: Apache License 2.0.
+  * KITScenes-derived media, ego masks and scene assets: CC BY-NC 4.0 plus the
+    KITScenes dataset terms, NON-COMMERCIAL.
+
+Scene reconstruction (training) therefore requires non-commercial components,
+and every published scene and video is non-commercial. Treat SplatPilot as a
+non-commercial research project unless you have separate rights to these parts.
+
+Full license texts are in third_party/licenses/.
+
+===============================================================================
+1. HUGSIM (MIT License)
+===============================================================================
+https://github.com/hyzhou404/HUGSIM
+Copyright (c) 2024 X-Dimensional Representations Lab (X-D Lab) of Zhejiang University
+License text: third_party/licenses/HUGSIM_LICENSE.txt
+
+The HUGSIM+EMD backend under splatpilot/backends/hugsim/ is derived from HUGSIM:
+  * splatpilot/backends/hugsim/native/  training backend (train.py,
+    train_ground.py, gaussian_renderer/, scene/, utils/) adapted from HUGSIM's
+    training code, with full-state checkpoint/resume, ego-masked supervision
+    and package-relative imports added.
+  * splatpilot/backends/hugsim/{models,rasterizer,renderer}.py  inference-only
+    port of HUGSIM's runtime rendering path.
+  * splatpilot/backends/hugsim/native/assets/vehicle_template/benz_kitscenes.ply
+    actor initialization template from the HUGSIM repository.
+  * splatpilot/datasets/kitscenes/preprocessing/  parts of the KITScenes
+    conversion follow HUGSIM's data-conversion scripts.
+
+===============================================================================
+2. 3D Gaussian Splatting (Gaussian-Splatting License, NON-COMMERCIAL)
+===============================================================================
+https://github.com/graphdeco-inria/gaussian-splatting
+Copyright (C) 2023, Inria, GRAPHDECO research group, and the Max Planck Institut
+for Informatik (MPII)
+License text: third_party/licenses/GAUSSIAN_SPLATTING_LICENSE.md
+(a copy is also placed next to the files at
+splatpilot/backends/hugsim/native/utils/LICENSE.md)
+
+HUGSIM builds on the 3D Gaussian Splatting code base. The following files carry
+the Inria copyright header, which is retained unmodified, and are distributed
+under the Gaussian-Splatting License (free for non-commercial, research and
+evaluation use only):
+  * splatpilot/backends/hugsim/native/utils/general_utils.py
+  * splatpilot/backends/hugsim/native/utils/graphics_utils.py
+  * splatpilot/backends/hugsim/native/utils/image_utils.py
+  * splatpilot/backends/hugsim/native/utils/loss_utils.py
+    (SSIM based on pytorch-ssim, MIT License, Copyright Evan Su, 2017)
+  * splatpilot/backends/hugsim/native/utils/system_utils.py
+Other files of the training backend (for example scene/gaussian_model.py,
+scene/cameras.py, gaussian_renderer/__init__.py) follow the structure of the
+3D Gaussian Splatting code base as adapted by HUGSIM. If you need commercial
+rights, contact Inria (see the license) and review the whole training backend.
+The runtime renderer, the web simulator and the interactive client do not
+import these files.
+
+The training backend also requires the simple-knn CUDA extension
+(https://gitlab.inria.fr/bkerbl/simple-knn), which is under the same
+non-commercial Gaussian-Splatting License. It is an installation dependency
+and is not included in this repository.
+
+===============================================================================
+3. EMD: Explicit Motion Modeling for High-Quality Street Gaussian Splatting
+   (Apache License 2.0)
+===============================================================================
+https://github.com/qingpowuwu/emd
+License text: third_party/licenses/EMD_LICENSE.txt
+
+The dynamic-actor motion refinement implements the EMD method:
+  * splatpilot/backends/hugsim/native/scene/obj_model_emd.py
+  * splatpilot/backends/hugsim/models.py (RuntimeActorModel)
+Modification statement: the EMD temporal embeddings and motion heads were
+re-implemented on HUGSIM's per-actor Gaussian model and integrated with HUGSIM's
+training schedule, checkpoints and inference-only runtime by the SplatPilot
+contributors. Both files carry a notice saying so.
+
+===============================================================================
+4. PlenOctrees (BSD-style license)
+===============================================================================
+splatpilot/backends/hugsim/native/utils/sh_utils.py
+Copyright 2021 The PlenOctree Authors. The license is reproduced in the file
+header and retained unmodified.
+
+===============================================================================
+5. Mapillary SeamSeg and In-Place Activated BatchNorm (BSD 3-Clause)
+===============================================================================
+https://github.com/mapillary/seamseg (commit 74ebe0790ce1fb1e1a7b9a2496f51a64e89b8a98)
+https://github.com/mapillary/inplace_abn
+Copyright (c) 2019, mapillary / Copyright (c) 2017, mapillary
+License texts: third_party/licenses/SEAMSEG_LICENSE.txt,
+               third_party/licenses/INPLACE_ABN_LICENSE.txt
+
+splatpilot/datasets/kitscenes/preprocessing/seamseg/ is a pure-PyTorch port of
+the SeamSeg inference path (network modules, proposal and detection algorithms,
+ROI sampling and NMS semantics, test-time transform, panoptic mask pasting);
+seamseg/abn.py re-implements the evaluation-mode arithmetic of In-Place ABN.
+
+===============================================================================
+6. Dependencies installed separately (not included in this repository)
+===============================================================================
+  * gsplat (Apache License 2.0, Copyright 2025 Nerfstudio Team)
+    https://github.com/nerfstudio-project/gsplat
+    third_party/licenses/GSPLAT_LICENSE.txt
+  * tiny-cuda-nn (BSD 3-Clause, Copyright (c) 2020-2025 NVIDIA CORPORATION)
+    https://github.com/NVlabs/tiny-cuda-nn
+    third_party/licenses/TINY_CUDA_NN_LICENSE.txt
+  * simple-knn (Gaussian-Splatting License, non-commercial; training only)
+  * PyTorch, torchvision, NumPy, SciPy, OpenCV, Open3D, roma, torchmetrics,
+    OmegaConf, plyfile, FastAPI, uvicorn, websockets and the other packages
+    listed in pyproject.toml, each under its own license.
+
+===============================================================================
+7. Pretrained weights (never bundled; downloaded or supplied by the user)
+===============================================================================
+  * SegFormer-B5 Cityscapes (nvidia/segformer-b5-finetuned-cityscapes-1024-1024),
+    used for semantic preparation: NVIDIA Source Code License for SegFormer,
+    research or evaluation purposes only.
+    https://github.com/NVlabs/SegFormer/blob/master/LICENSE
+  * SeamSeg seamseg_r50_vistas (optional, only for clips without
+    dataset-supplied SeamSeg predictions): CC BY-NC-SA 4.0.
+  * The LPIPS network weights used for evaluation metrics are fetched by
+    torchmetrics under their own license.
+
+===============================================================================
+8. KITScenes dataset and derived material (CC BY-NC 4.0 + dataset terms)
+===============================================================================
+KITScenes-Multimodal, Institute of Measurement and Control Systems (MRT),
+Karlsruhe Institute of Technology. https://kitscenes.com
+https://huggingface.co/datasets/KIT-MRT/KITScenes-Multimodal
+License: Creative Commons Attribution-NonCommercial 4.0 International
+(https://creativecommons.org/licenses/by-nc/4.0/) with additional dataset terms,
+which prevail where they differ.
+
+No raw KITScenes data is included in this repository. The following material
+is derived from KITScenes and is distributed under CC BY-NC 4.0, non-commercial
+only, with attribution to KITScenes:
+  * media/  all images, GIFs and videos (ground-truth frames and neural
+    renderings of KITScenes recordings). Changes: frames were reconstructed
+    with 3D Gaussian Splatting, re-rendered, cropped, resized and annotated.
+  * splatpilot/datasets/kitscenes/assets/ego_masks/ and ego_train_masks/
+    camera masks of the recording vehicle.
+  * Any released renderer asset (scene.pth, dynamic_*.pth, ground_param.pkl,
+    meta_data.json, ego PCA files): Gaussian scene representations fitted to
+    KITScenes images and LiDAR.
+Faces and licence plates in KITScenes are anonymized by the dataset providers.
+Privacy or removal requests concerning dataset content: info@mrt.kit.edu.
+If you publish media made with SplatPilot from KITScenes data, include a link to
+https://kitscenes.com and cite the dataset (see CITATION.cff and README.md).

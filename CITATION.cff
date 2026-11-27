@@ -1,0 +1,95 @@
+cff-version: 1.2.0
+message: >-
+  If you use SplatPilot, please cite the software and the works it builds on
+  (HUGSIM, EMD, 3D Gaussian Splatting) and the KITScenes dataset.
+title: "SplatPilot: Interactive Driving Through Reconstructed Gaussian Worlds"
+type: software
+authors:
+  - name: "SplatPilot contributors"
+version: 0.1.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/CodeName-Detective/SplatPilot"
+keywords:
+  - gaussian-splatting
+  - 3dgs
+  - autonomous-driving
+  - simulation
+  - neural-rendering
+  - hugsim
+  - dynamic-scenes
+references:
+  - type: article
+    title: "HUGSIM: A Real-Time, Photo-Realistic and Closed-Loop Simulator for Autonomous Driving"
+    authors:
+      - family-names: Zhou
+        given-names: Hongyu
+      - family-names: Lin
+        given-names: Longzhong
+      - family-names: Wang
+        given-names: Jiabao
+      - family-names: Lu
+        given-names: Yichong
+      - family-names: Bai
+        given-names: Dongfeng
+      - family-names: Liu
+        given-names: Bingbing
+      - family-names: Wang
+        given-names: Yue
+      - family-names: Geiger
+        given-names: Andreas
+      - family-names: Liao
+        given-names: Yiyi
+    year: 2024
+    journal: "arXiv preprint arXiv:2412.01718"
+    url: "https://github.com/hyzhou404/HUGSIM"
+  - type: conference-paper
+    title: "EMD: Explicit Motion Modeling for High-Quality Street Gaussian Splatting"
+    authors:
+      - family-names: Wei
+        given-names: Xiaobao
+      - family-names: Wuwu
+        given-names: Qingpo
+      - family-names: Zhao
+        given-names: Zhongyu
+      - family-names: Wu
+        given-names: Zhuangzhe
+      - family-names: Huang
+        given-names: Nan
+      - family-names: Lu
+        given-names: Ming
+      - family-names: Ma
+        given-names: Ningning
+      - family-names: Zhang
+        given-names: Shanghang
+    year: 2025
+    conference:
+      name: "IEEE/CVF International Conference on Computer Vision (ICCV)"
+    url: "https://github.com/qingpowuwu/emd"
+  - type: article
+    title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+    authors:
+      - family-names: Kerbl
+        given-names: Bernhard
+      - family-names: Kopanas
+        given-names: Georgios
+      - family-names: Leimkühler
+        given-names: Thomas
+      - family-names: Drettakis
+        given-names: George
+    year: 2023
+    journal: "ACM Transactions on Graphics"
+    volume: 42
+    issue: 4
+  - type: dataset
+    title: "The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset"
+    authors:
+      - family-names: Schwarzkopf
+        given-names: Richard
+      - name: "et al."
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2606.02956"
+    url: "https://kitscenes.com"
+    license: CC-BY-NC-4.0
